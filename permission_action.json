@@ -1,0 +1,14 @@
+{
+  "permission": "action_without_expectation",
+  "action": {
+    "allowed": true,
+    "required": false,
+    "evaluated": false
+  },
+  "result": {
+    "may_occur": true,
+    "may_not_occur": true,
+    "has_no_obligation": true
+  },
+  "principle": "An action may be taken without the system awaiting its effect."
+}
